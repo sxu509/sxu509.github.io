@@ -19,13 +19,3 @@ Changes pushed to `main` are published automatically.
 To preview locally, install Ruby and Bundler, then run `bundle install` and
 `bundle exec jekyll serve`.
 
-## Content sources
-
-Biography, research, and teaching experience are based on Su Xu's supplied CV.
-Course titles, personal text, and the portrait come from the
-[previous website](https://sites.google.com/view/su-xu).
-The Personal page uses the supplied `pp.png` and `Bobby.png` photographs.
-
-The four DOI-linked papers were checked on 2026-09-28 against Oxford Academic,
-AIMS Press, Crossref, and the bioRxiv API. Preprints are listed separately from
-peer-reviewed articles. Manuscripts in preparation follow the supplied CV.
